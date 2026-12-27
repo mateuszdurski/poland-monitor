@@ -1,0 +1,2109 @@
+{
+ "country": {
+  "pkb_wzrost": {
+   "dataset": "namq_10_gdp",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "Q": "Quarterly"
+     }
+    },
+    "unit": {
+     "n": 34,
+     "values": {
+      "CLV_I20": "Chain linked volumes, index 2020=100",
+      "CLV_I15": "Chain linked volumes, index 2015=100",
+      "CLV_I10": "Chain linked volumes, index 2010=100",
+      "CLV_I05": "Chain linked volumes, index 2005=100",
+      "PC_GDP": "Percentage of gross domestic product (GDP)",
+      "CP_MEUR": "Current prices, million euro",
+      "CP_MNAC": "Current prices, million units of national currency",
+      "CLV20_MEUR": "Chain linked volumes (2020), million euro",
+      "CLV15_MEUR": "Chain linked volumes (2015), million euro",
+      "CLV10_MEUR": "Chain linked volumes (2010), million euro",
+      "CLV05_MEUR": "Chain linked volumes (2005), million euro",
+      "CLV20_MNAC": "Chain linked volumes (2020), million units of national currency",
+      "CLV15_MNAC": "Chain linked volumes (2015), million units of national currency",
+      "CLV10_MNAC": "Chain linked volumes (2010), million units of national currency",
+      "CLV05_MNAC": "Chain linked volumes (2005), million units of national currency",
+      "CLV_PCH_PRE": "Chain linked volumes, percentage change on previous period",
+      "CLV_PCH_SM": "Chain linked volumes, percentage change compared to same period in previous year",
+      "CLV_PCH_ANN": "Chain linked volumes, annualized percentage change on previous period",
+      "PYP_MEUR": "Previous year prices, million euro",
+      "PYP_MNAC": "Previous year prices, million units of national currency",
+      "CON_PPCH_PRE": "Contribution to GDP growth, percentage point change on previous period",
+      "CON_PPCH_SM": "Contribution to GDP growth, percentage point change compared to same period in previous year",
+      "PD20_EUR": "Price index (implicit deflator), 2020=100, euro",
+      "PD15_EUR": "Price index (implicit deflator), 2015=100, euro",
+      "PD10_EUR": "Price index (implicit deflator), 2010=100, euro"
+     }
+    },
+    "s_adj": {
+     "n": 4,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "SA": "Seasonally adjusted data, not calendar adjusted data",
+      "CA": "Calendar adjusted data, not seasonally adjusted data",
+      "SCA": "Seasonally and calendar adjusted data"
+     }
+    },
+    "na_item": {
+     "n": 39,
+     "values": {
+      "B1G": "Value added, gross",
+      "B1GQ": "Gross domestic product at market prices",
+      "B2A3G": "Operating surplus and mixed income, gross",
+      "P3_P5": "Final consumption expenditure and gross capital formation",
+      "P3_P6": "Final consumption expenditure, gross capital formation and exports of goods and services",
+      "P3_S13": "Final consumption expenditure of general government",
+      "P3": "Final consumption expenditure",
+      "P31_S13": "Individual consumption expenditure of general government",
+      "P31_S14": "Final consumption expenditure of household",
+      "P31_S14_S15": "Household and NPISH final consumption expenditure",
+      "P31_S15": "Final consumption expenditure of NPISH",
+      "P32_S13": "Collective consumption expenditure of general government",
+      "P41": "Actual individual consumption",
+      "P5G": "Gross capital formation",
+      "P51G": "Gross fixed capital formation",
+      "P52_P53": "Changes in inventories and acquisitions less disposals of valuables",
+      "P52": "Changes in inventories",
+      "P53": "Acquisitions less disposals of valuables",
+      "P6": "Exports of goods and services",
+      "P6X7": "Exports less imports of goods and services",
+      "P61": "Exports of goods",
+      "P61X71": "Exports less imports of goods",
+      "P62": "Exports of services",
+      "P62X72": "Exports less imports of services",
+      "P7": "Imports of goods and services"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-Q3": "2026-Q3"
+     }
+    }
+   },
+   "last_period": {
+    "2026-Q3": "2026-Q3"
+   },
+   "updated": "2026-12-18T11:00:00+0100",
+   "http_full": 413,
+   "full_error": "{\"error\": [{\"status\": 413, \"id\": 413, \"label\": \"ASYNCHRONOUS_RESPONSE. Your request will be treated asynchronously. Please try again later.\"}]}",
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "pkb_per_capita": {
+   "dataset": "nama_10_pc",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 12,
+     "values": {
+      "PC_EU27_2020_HAB_MEUR_CP": "Percentage of EU27 (from 2020) total per capita (based on million euro, EU27 from 2020), current prices",
+      "PC_EU27_2020_HAB_MPPS_CP": "Percentage of EU27 (from 2020) total per capita (based on million purchasing power standards, EU27 from 2020), current prices",
+      "CP_EUR_HAB": "Current prices, euro per capita",
+      "CP_NAC_HAB": "Current prices, units of national currency per capita",
+      "CP_PPS_EU27_2020_HAB": "Current prices, purchasing power standard (PPS, EU27 from 2020) per capita",
+      "CLV_I20_HAB": "Chain linked volumes, Index 2020=100, per capita",
+      "CLV_I15_HAB": "Chain linked volumes, Index 2015=100, per capita",
+      "CLV_I10_HAB": "Chain linked volumes, Index 2010=100, per capita",
+      "CLV20_EUR_HAB": "Chain linked volumes (2020), euro per capita",
+      "CLV15_EUR_HAB": "Chain linked volumes (2015), euro per capita",
+      "CLV10_EUR_HAB": "Chain linked volumes (2010), euro per capita",
+      "CLV_PCH_PRE_HAB": "Chain linked volumes, percentage change on previous period, per capita"
+     }
+    },
+    "na_item": {
+     "n": 9,
+     "values": {
+      "B1GQ": "Gross domestic product at market prices",
+      "P3_S13": "Final consumption expenditure of general government",
+      "P3": "Final consumption expenditure",
+      "P31_S13": "Individual consumption expenditure of general government",
+      "P31_S14": "Final consumption expenditure of household",
+      "P31_S14_S15": "Household and NPISH final consumption expenditure",
+      "P31_S15": "Final consumption expenditure of NPISH",
+      "P32_S13": "Collective consumption expenditure of general government",
+      "P41": "Actual individual consumption"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-18T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "1975",
+   "last_period_full": "2025",
+   "n_periods": 51,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "pkb_per_capita_alt": {
+   "dataset": "tec00114",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "indic_ppp": {
+     "n": 1,
+     "values": {
+      "VI_PPS_EU27_2020_HAB": "Volume indices of real expenditure per capita (in PPS_EU27_2020=100)"
+     }
+    },
+    "ppp_cat18": {
+     "n": 1,
+     "values": {
+      "GDP": "Gross domestic product"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-17T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "2014",
+   "last_period_full": "2025",
+   "n_periods": 12,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "pkb_nominalny_q": {
+   "dataset": "namq_10_gdp",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "Q": "Quarterly"
+     }
+    },
+    "unit": {
+     "n": 34,
+     "values": {
+      "CLV_I20": "Chain linked volumes, index 2020=100",
+      "CLV_I15": "Chain linked volumes, index 2015=100",
+      "CLV_I10": "Chain linked volumes, index 2010=100",
+      "CLV_I05": "Chain linked volumes, index 2005=100",
+      "PC_GDP": "Percentage of gross domestic product (GDP)",
+      "CP_MEUR": "Current prices, million euro",
+      "CP_MNAC": "Current prices, million units of national currency",
+      "CLV20_MEUR": "Chain linked volumes (2020), million euro",
+      "CLV15_MEUR": "Chain linked volumes (2015), million euro",
+      "CLV10_MEUR": "Chain linked volumes (2010), million euro",
+      "CLV05_MEUR": "Chain linked volumes (2005), million euro",
+      "CLV20_MNAC": "Chain linked volumes (2020), million units of national currency",
+      "CLV15_MNAC": "Chain linked volumes (2015), million units of national currency",
+      "CLV10_MNAC": "Chain linked volumes (2010), million units of national currency",
+      "CLV05_MNAC": "Chain linked volumes (2005), million units of national currency",
+      "CLV_PCH_PRE": "Chain linked volumes, percentage change on previous period",
+      "CLV_PCH_SM": "Chain linked volumes, percentage change compared to same period in previous year",
+      "CLV_PCH_ANN": "Chain linked volumes, annualized percentage change on previous period",
+      "PYP_MEUR": "Previous year prices, million euro",
+      "PYP_MNAC": "Previous year prices, million units of national currency",
+      "CON_PPCH_PRE": "Contribution to GDP growth, percentage point change on previous period",
+      "CON_PPCH_SM": "Contribution to GDP growth, percentage point change compared to same period in previous year",
+      "PD20_EUR": "Price index (implicit deflator), 2020=100, euro",
+      "PD15_EUR": "Price index (implicit deflator), 2015=100, euro",
+      "PD10_EUR": "Price index (implicit deflator), 2010=100, euro"
+     }
+    },
+    "s_adj": {
+     "n": 4,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "SA": "Seasonally adjusted data, not calendar adjusted data",
+      "CA": "Calendar adjusted data, not seasonally adjusted data",
+      "SCA": "Seasonally and calendar adjusted data"
+     }
+    },
+    "na_item": {
+     "n": 39,
+     "values": {
+      "B1G": "Value added, gross",
+      "B1GQ": "Gross domestic product at market prices",
+      "B2A3G": "Operating surplus and mixed income, gross",
+      "P3_P5": "Final consumption expenditure and gross capital formation",
+      "P3_P6": "Final consumption expenditure, gross capital formation and exports of goods and services",
+      "P3_S13": "Final consumption expenditure of general government",
+      "P3": "Final consumption expenditure",
+      "P31_S13": "Individual consumption expenditure of general government",
+      "P31_S14": "Final consumption expenditure of household",
+      "P31_S14_S15": "Household and NPISH final consumption expenditure",
+      "P31_S15": "Final consumption expenditure of NPISH",
+      "P32_S13": "Collective consumption expenditure of general government",
+      "P41": "Actual individual consumption",
+      "P5G": "Gross capital formation",
+      "P51G": "Gross fixed capital formation",
+      "P52_P53": "Changes in inventories and acquisitions less disposals of valuables",
+      "P52": "Changes in inventories",
+      "P53": "Acquisitions less disposals of valuables",
+      "P6": "Exports of goods and services",
+      "P6X7": "Exports less imports of goods and services",
+      "P61": "Exports of goods",
+      "P61X71": "Exports less imports of goods",
+      "P62": "Exports of services",
+      "P62X72": "Exports less imports of services",
+      "P7": "Imports of goods and services"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-Q3": "2026-Q3"
+     }
+    }
+   },
+   "last_period": {
+    "2026-Q3": "2026-Q3"
+   },
+   "updated": "2026-12-18T11:00:00+0100",
+   "http_full": 413,
+   "full_error": "{\"error\": [{\"status\": 413, \"id\": 413, \"label\": \"ASYNCHRONOUS_RESPONSE. Your request will be treated asynchronously. Please try again later.\"}]}",
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "pkb_nominalny_y": {
+   "dataset": "nama_10_gdp",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 32,
+     "values": {
+      "CLV_I20": "Chain linked volumes, index 2020=100",
+      "CLV_I15": "Chain linked volumes, index 2015=100",
+      "CLV_I10": "Chain linked volumes, index 2010=100",
+      "CLV_I05": "Chain linked volumes, index 2005=100",
+      "PC_GDP": "Percentage of gross domestic product (GDP)",
+      "PC_EU27_2020_MEUR_CP": "Percentage of EU27 (from 2020) total (based on million euro), current prices",
+      "PC_EU27_2020_MPPS_CP": "Percentage of EU27 (from 2020) total (based on million purchasing power standards), current prices",
+      "CP_MEUR": "Current prices, million euro",
+      "CP_MNAC": "Current prices, million units of national currency",
+      "CP_MPPS_EU27_2020": "Current prices, million purchasing power standards (PPS, EU27 from 2020)",
+      "CLV20_MEUR": "Chain linked volumes (2020), million euro",
+      "CLV15_MEUR": "Chain linked volumes (2015), million euro",
+      "CLV10_MEUR": "Chain linked volumes (2010), million euro",
+      "CLV05_MEUR": "Chain linked volumes (2005), million euro",
+      "CLV20_MNAC": "Chain linked volumes (2020), million units of national currency",
+      "CLV15_MNAC": "Chain linked volumes (2015), million units of national currency",
+      "CLV10_MNAC": "Chain linked volumes (2010), million units of national currency",
+      "CLV05_MNAC": "Chain linked volumes (2005), million units of national currency",
+      "CLV_PCH_PRE": "Chain linked volumes, percentage change on previous period",
+      "PYP_MEUR": "Previous year prices, million euro",
+      "PYP_MNAC": "Previous year prices, million units of national currency",
+      "CON_PPCH_PRE": "Contribution to GDP growth, percentage point change on previous period",
+      "PD20_EUR": "Price index (implicit deflator), 2020=100, euro",
+      "PD15_EUR": "Price index (implicit deflator), 2015=100, euro",
+      "PD10_EUR": "Price index (implicit deflator), 2010=100, euro"
+     }
+    },
+    "na_item": {
+     "n": 39,
+     "values": {
+      "B1G": "Value added, gross",
+      "B1GQ": "Gross domestic product at market prices",
+      "B2A3G": "Operating surplus and mixed income, gross",
+      "P3_P5": "Final consumption expenditure and gross capital formation",
+      "P3_P6": "Final consumption expenditure, gross capital formation and exports of goods and services",
+      "P3_S13": "Final consumption expenditure of general government",
+      "P3": "Final consumption expenditure",
+      "P31_S13": "Individual consumption expenditure of general government",
+      "P31_S14": "Final consumption expenditure of household",
+      "P31_S14_S15": "Household and NPISH final consumption expenditure",
+      "P31_S15": "Final consumption expenditure of NPISH",
+      "P32_S13": "Collective consumption expenditure of general government",
+      "P41": "Actual individual consumption",
+      "P5G": "Gross capital formation",
+      "P51G": "Gross fixed capital formation",
+      "P52_P53": "Changes in inventories and acquisitions less disposals of valuables",
+      "P52": "Changes in inventories",
+      "P53": "Acquisitions less disposals of valuables",
+      "P6": "Exports of goods and services",
+      "P6X7": "Exports less imports of goods and services",
+      "P61": "Exports of goods",
+      "P61X71": "Exports less imports of goods",
+      "P62": "Exports of services",
+      "P62X72": "Exports less imports of services",
+      "P7": "Imports of goods and services"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-18T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "1975",
+   "last_period_full": "2025",
+   "n_periods": 51,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "inflacja_hicp": {
+   "dataset": "prc_hicp_manr",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "M": "Monthly"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "RCH_A": "Annual rate of change"
+     }
+    },
+    "coicop": {
+     "n": 467,
+     "values": {
+      "CP00": "All-items HICP",
+      "CP01": "Food and non-alcoholic beverages",
+      "CP011": "Food",
+      "CP0111": "Bread and cereals",
+      "CP01111": "Rice",
+      "CP01112": "Flours and other cereals",
+      "CP01113": "Bread",
+      "CP01114": "Other bakery products",
+      "CP01115": "Pizza and quiche",
+      "CP01116": "Pasta products and couscous",
+      "CP01117": "Breakfast cereals",
+      "CP01118": "Other cereal products",
+      "CP0112": "Meat",
+      "CP01121": "Beef and veal",
+      "CP01122": "Pork",
+      "CP01123": "Lamb and goat",
+      "CP01124": "Poultry",
+      "CP01125": "Other meats",
+      "CP01126": "Edible offal",
+      "CP01127": "Dried, salted or smoked meat",
+      "CP01128": "Other meat preparations",
+      "CP0113": "Fish and seafood",
+      "CP01131": "Fresh or chilled fish",
+      "CP01132": "Frozen fish",
+      "CP01133": "Fresh or chilled seafood"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025-12": "2025-12"
+     }
+    }
+   },
+   "last_period": {
+    "2025-12": "2025-12"
+   },
+   "updated": "2026-02-06T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1997-01",
+   "last_period_full": "2025-12",
+   "n_periods": 348,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "produkcja_przem": {
+   "dataset": "sts_inpr_m",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "M": "Monthly"
+     }
+    },
+    "indic_bt": {
+     "n": 1,
+     "values": {
+      "PRD": "Production (volume)"
+     }
+    },
+    "nace_r2": {
+     "n": 361,
+     "values": {
+      "B-D": "Mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply",
+      "MIG_ING_CAG": "MIG - intermediate and capital goods",
+      "MIG_ING": "MIG - intermediate goods",
+      "MIG_NRG_X_E": "MIG - energy (except section E)",
+      "MIG_NRG_X_D_E": "MIG - energy (except sections D and E)",
+      "MIG_CAG": "MIG - capital goods",
+      "MIG_COG": "MIG - consumer goods",
+      "MIG_COG_X_FOOD": "MIG - consumer goods (except food, beverages and tobacco)",
+      "MIG_DCOG": "MIG - durable consumer goods",
+      "MIG_NDCOG": "MIG - non-durable consumer goods",
+      "B_C": "Mining and quarrying; manufacturing",
+      "B_C_X_MIG_NRG": "Mining and quarrying; manufacturing (except MIG energy)",
+      "B-D_X_FOOD": "Mining and quarrying; manufacturing; electricity, gas, steam and air conditioning supply (except food, beverages and tobacco)",
+      "B_C_X_FD_MIG_NRG": "Mining and quarrying; manufacturing (except MIG energy), except food, beverages and tobacco",
+      "B": "Mining and quarrying",
+      "B05": "Mining of coal and lignite",
+      "B051": "Mining of hard coal",
+      "B052": "Mining of lignite",
+      "B06": "Extraction of crude petroleum and natural gas",
+      "B061": "Extraction of crude petroleum",
+      "B062": "Extraction of natural gas",
+      "B07": "Mining of metal ores",
+      "B071": "Mining of iron ores",
+      "B072": "Mining of non-ferrous metal ores",
+      "B08": "Other mining and quarrying"
+     }
+    },
+    "s_adj": {
+     "n": 3,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "CA": "Calendar adjusted data, not seasonally adjusted data",
+      "SCA": "Seasonally and calendar adjusted data"
+     }
+    },
+    "unit": {
+     "n": 5,
+     "values": {
+      "I21": "Index, 2021=100",
+      "I15": "Index, 2015=100",
+      "I10": "Index, 2010=100",
+      "PCH_PRE": "Percentage change on previous period",
+      "PCH_SM": "Percentage change compared to same period in previous year"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-10": "2026-10"
+     }
+    }
+   },
+   "last_period": {
+    "2026-10": "2026-10"
+   },
+   "updated": "2026-12-17T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "1953-01",
+   "last_period_full": "2026-10",
+   "n_periods": 886,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "dlug_pkb": {
+   "dataset": "gov_10q_ggdebt",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "Q": "Quarterly"
+     }
+    },
+    "na_item": {
+     "n": 20,
+     "values": {
+      "F2": "Currency and deposits",
+      "F21": "Currency",
+      "F22_F29": "Transferable deposits; other deposits",
+      "F3": "Debt securities",
+      "F31": "Short-term debt securities",
+      "F32": "Long-term debt securities",
+      "F4": "Loans",
+      "F41": "Short-term - loans",
+      "F42": "Long-term - loans",
+      "IGL_F4_EA21": "Intergovernmental lending within EA21 (from 2026)",
+      "IGL_F4_EA20": "Intergovernmental lending within EA20 (2023-2025)",
+      "IGL_F4_EA19": "Intergovernmental lending within EA19 (2015-2022)",
+      "IGL_F4_EU27_2020": "Intergovernmental lending within EU27 (from 2020)",
+      "GD": "Government consolidated gross debt",
+      "GD_NAC": "General government gross debt, of which in national currency",
+      "GD_FOR": "General government gross debt, of which in foreign currency",
+      "GD_S1": "General government gross debt, of which domestic counterparts",
+      "GD_S2": "General government gross debt, of which non-domestic counterparts",
+      "GD_LL": "General government gross debt, long-term original maturity, of which payment due in more than one year",
+      "GD_TS": "General government gross debt, short-term remaining maturity"
+     }
+    },
+    "sector": {
+     "n": 8,
+     "values": {
+      "S11001": "Public non-financial corporations",
+      "S13": "General government",
+      "S1311": "Central government",
+      "S13111": "Budgetary central government",
+      "S13112": "Central government other than budgetary central government",
+      "S1312": "State government",
+      "S1313": "Local government",
+      "S1314": "Social security funds"
+     }
+    },
+    "unit": {
+     "n": 4,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "PC_GDP": "Percentage of gross domestic product (GDP)",
+      "PC_TOT": "Percentage of total"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-Q2": "2026-Q2"
+     }
+    }
+   },
+   "last_period": {
+    "2026-Q2": "2026-Q2"
+   },
+   "updated": "2026-11-12T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1994-Q1",
+   "last_period_full": "2026-Q2",
+   "n_periods": 130,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "deficyt_y": {
+   "dataset": "gov_10dd_edpt1",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 3,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "PC_GDP": "Percentage of gross domestic product (GDP)"
+     }
+    },
+    "sector": {
+     "n": 6,
+     "values": {
+      "S1": "Total economy",
+      "S13": "General government",
+      "S1311": "Central government",
+      "S1312": "State government",
+      "S1313": "Local government",
+      "S1314": "Social security funds"
+     }
+    },
+    "na_item": {
+     "n": 18,
+     "values": {
+      "B1GQ": "Gross domestic product at market prices",
+      "B5GQ": "Gross national income at market prices",
+      "B9": "Net lending (+)/net borrowing (-)",
+      "P51G": "Gross fixed capital formation",
+      "D41PAY": "Interest, expenditure",
+      "IGL_F4_EA21": "Intergovernmental lending within EA21 (from 2026)",
+      "IGL_F4_EA20": "Intergovernmental lending within EA20 (2023-2025)",
+      "IGL_F4_EA19": "Intergovernmental lending within EA19 (2015-2022)",
+      "IGL_F4_EU27_2020": "Intergovernmental lending within EU27 (from 2020)",
+      "GD": "Government consolidated gross debt",
+      "GD_F2": "Government consolidated gross debt at face value - currency and deposits",
+      "GD_F3": "Government consolidated gross debt at face value - debt securities",
+      "GD_F31": "Government consolidated gross debt at face value - short-term debt securities",
+      "GD_F32": "Government consolidated gross debt at face value - long-term debt securities",
+      "GD_F4": "Government consolidated gross debt at face value - loans",
+      "GD_F41": "Government consolidated gross debt at face value - short-term loans",
+      "GD_F42": "Government consolidated gross debt at face value - long-term loans",
+      "AF_81L": "Trade credits and advances - liabilities"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-10-21T11:00:00+0200",
+   "http_full": 200,
+   "first_period": "1995",
+   "last_period_full": "2025",
+   "n_periods": 31,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "deficyt_q": {
+   "dataset": "gov_10q_ggnfa",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "Q": "Quarterly"
+     }
+    },
+    "unit": {
+     "n": 3,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "PC_GDP": "Percentage of gross domestic product (GDP)"
+     }
+    },
+    "s_adj": {
+     "n": 3,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "SA": "Seasonally adjusted data, not calendar adjusted data",
+      "SCA": "Seasonally and calendar adjusted data"
+     }
+    },
+    "sector": {
+     "n": 6,
+     "values": {
+      "S13": "General government",
+      "S1311": "Central government",
+      "S1312": "State government",
+      "S1313": "Local government",
+      "S1314": "Social security funds",
+      "S212": "Institutions and bodies of the European Union"
+     }
+    },
+    "na_item": {
+     "n": 53,
+     "values": {
+      "B1G": "Value added, gross",
+      "B8G": "Saving, gross",
+      "B9": "Net lending (+)/net borrowing (-)",
+      "P1": "Output",
+      "P11_P12_P131": "Market output, output for own final use and payments for non-market output",
+      "P2": "Intermediate consumption",
+      "P3": "Final consumption expenditure",
+      "P31": "Individual consumption expenditure",
+      "P32": "Collective consumption expenditure",
+      "P5": "Gross capital formation",
+      "P51G": "Gross fixed capital formation",
+      "P51C": "Consumption of fixed capital",
+      "P52_P53": "Changes in inventories and acquisitions less disposals of valuables",
+      "D1PAY": "Compensation of employees, expenditure",
+      "D2_D5_D91_D61_M_D995": "Total receipts from taxes and social contributions (including imputed social contributions) after deduction of amounts assessed but unlikely to be collected",
+      "D2REC": "Taxes on production and imports, revenue",
+      "D21REC": "Taxes on products, revenue",
+      "D211REC": "Value added type taxes (VAT), revenue",
+      "D29PAY": "Other taxes on production, expenditure",
+      "D29REC": "Other taxes on production, revenue",
+      "D3PAY": "Subsidies, expenditure",
+      "D31PAY": "Subsidies on products, expenditure",
+      "D39PAY": "Other subsidies on production, expenditure",
+      "D39REC": "Other subsidies on production, revenue",
+      "D4PAY": "Property income, expenditure"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-Q2": "2026-Q2"
+     }
+    }
+   },
+   "last_period": {
+    "2026-Q2": "2026-Q2"
+   },
+   "updated": "2026-10-21T11:00:00+0200",
+   "http_full": 200,
+   "first_period": "1995-Q1",
+   "last_period_full": "2026-Q2",
+   "n_periods": 126,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "dochody_wydatki_y": {
+   "dataset": "gov_10a_main",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 3,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "PC_GDP": "Percentage of gross domestic product (GDP)"
+     }
+    },
+    "sector": {
+     "n": 7,
+     "values": {
+      "S1": "Total economy",
+      "S13": "General government",
+      "S1311": "Central government",
+      "S1312": "State government",
+      "S1313": "Local government",
+      "S1314": "Social security funds",
+      "S212": "Institutions and bodies of the European Union"
+     }
+    },
+    "na_item": {
+     "n": 121,
+     "values": {
+      "B1G": "Value added, gross",
+      "B1N": "Value added, net",
+      "B2N": "Net operating surplus",
+      "B5N": "Balance of primary incomes/national income, net",
+      "B6N": "Disposable income, net",
+      "B8G": "Saving, gross",
+      "B8N": "Saving, net",
+      "B9": "Net lending (+)/net borrowing (-)",
+      "P1": "Output",
+      "P11_P12": "Market output and output for own final use",
+      "P11_P12_P131": "Market output, output for own final use and payments for non-market output",
+      "P13": "Non-market output",
+      "P131": "Payments for non-market output",
+      "P132": "Non-market output, other",
+      "P2": "Intermediate consumption",
+      "P3": "Final consumption expenditure",
+      "P31": "Individual consumption expenditure",
+      "P32": "Collective consumption expenditure",
+      "P5": "Gross capital formation",
+      "P51G": "Gross fixed capital formation",
+      "P51C": "Consumption of fixed capital",
+      "P52_P53": "Changes in inventories and acquisitions less disposals of valuables",
+      "P11": "Market output",
+      "P12": "Output for own final use",
+      "D1PAY": "Compensation of employees, expenditure"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-10-21T11:00:00+0200",
+   "http_full": 200,
+   "first_period": "1975",
+   "last_period_full": "2025",
+   "n_periods": 51,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "podatki": {
+   "dataset": "gov_10a_taxag",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 4,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "PC_GDP": "Percentage of gross domestic product (GDP)",
+      "PC_TOT": "Percentage of total"
+     }
+    },
+    "sector": {
+     "n": 7,
+     "values": {
+      "S13_S212": "General government; institutions of the EU",
+      "S13": "General government",
+      "S1311": "Central government",
+      "S1312": "State government",
+      "S1313": "Local government",
+      "S1314": "Social security funds",
+      "S212": "Institutions and bodies of the European Union"
+     }
+    },
+    "na_item": {
+     "n": 93,
+     "values": {
+      "D2_D5_D91": "Total tax receipts",
+      "D2_D5_D91_D61_M_D611V_D612_M_M_D613V_D614_M_D995": "Total receipts from taxes and compulsory social contributions after deduction of amounts assessed but unlikely to be collected",
+      "D2_D5_D91_D61_M_D612_M_D614_M_D995": "Total receipts from taxes and social contributions after deduction of amounts assessed but unlikely to be collected",
+      "D2_D5_D91_D61_M_D995": "Total receipts from taxes and social contributions (including imputed social contributions) after deduction of amounts assessed but unlikely to be collected",
+      "D2": "Taxes on production and imports",
+      "D21": "Taxes on products",
+      "D211": "Value added type taxes (VAT)",
+      "D212": "Taxes and duties on imports excluding VAT",
+      "D2121": "Import duties",
+      "D2122": "Taxes on imports excluding VAT and import duties",
+      "D2122A": "Levies on imported agricultural products",
+      "D2122B": "Monetary compensatory amounts on imports",
+      "D2122C": "Excise duties",
+      "D2122D": "General sales taxes",
+      "D2122E": "Taxes on specific services",
+      "D2122F": "Profits of import monopolies",
+      "D214": "Taxes on products, except VAT and import taxes",
+      "D214A": "Excise duties and consumption taxes",
+      "D214B": "Stamp taxes",
+      "D214C": "Taxes on financial and capital transactions",
+      "D214D": "Car registration taxes",
+      "D214E": "Taxes on entertainment",
+      "D214F": "Taxes on lotteries, gambling and betting",
+      "D214G": "Taxes on insurance premiums",
+      "D214H": "Other taxes on specific services"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-11-05T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1995",
+   "last_period_full": "2025",
+   "n_periods": 31,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "bezrobocie": {
+   "dataset": "une_rt_m",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "M": "Monthly"
+     }
+    },
+    "s_adj": {
+     "n": 3,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "SA": "Seasonally adjusted data, not calendar adjusted data",
+      "TC": "Trend cycle data"
+     }
+    },
+    "age": {
+     "n": 3,
+     "values": {
+      "TOTAL": "Total",
+      "Y_LT25": "Less than 25 years",
+      "Y25-74": "From 25 to 74 years"
+     }
+    },
+    "unit": {
+     "n": 2,
+     "values": {
+      "THS_PER": "Thousand persons",
+      "PC_ACT": "Percentage of population in the labour force"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-11": "2026-11"
+     }
+    }
+   },
+   "last_period": {
+    "2026-11": "2026-11"
+   },
+   "updated": "2026-12-18T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1983-01",
+   "last_period_full": "2026-11",
+   "n_periods": 527,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "zatrudnienie_q": {
+   "dataset": "lfsi_emp_q",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "Q": "Quarterly"
+     }
+    },
+    "indic_em": {
+     "n": 2,
+     "values": {
+      "ACT": "Persons in the labour force",
+      "EMP_LFS": "Total employment (resident population concept - LFS)"
+     }
+    },
+    "s_adj": {
+     "n": 3,
+     "values": {
+      "NSA": "Unadjusted data (i.e. neither seasonally adjusted nor calendar adjusted data)",
+      "SA": "Seasonally adjusted data, not calendar adjusted data",
+      "TC": "Trend cycle data"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 7,
+     "values": {
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y15-64": "From 15 to 64 years",
+      "Y15-74": "From 15 to 74 years",
+      "Y20-64": "From 20 to 64 years",
+      "Y25-54": "From 25 to 54 years",
+      "Y55-64": "From 55 to 64 years"
+     }
+    },
+    "unit": {
+     "n": 2,
+     "values": {
+      "THS_PER": "Thousand persons",
+      "PC_POP": "Percentage of total population"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026-Q3": "2026-Q3"
+     }
+    }
+   },
+   "last_period": {
+    "2026-Q3": "2026-Q3"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "2003-Q1",
+   "last_period_full": "2026-Q3",
+   "n_periods": 95,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "zatrudnienie_y": {
+   "dataset": "lfsi_emp_a",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "indic_em": {
+     "n": 2,
+     "values": {
+      "ACT": "Persons in the labour force",
+      "EMP_LFS": "Total employment (resident population concept - LFS)"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 6,
+     "values": {
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y15-64": "From 15 to 64 years",
+      "Y20-64": "From 20 to 64 years",
+      "Y25-54": "From 25 to 54 years",
+      "Y55-64": "From 55 to 64 years"
+     }
+    },
+    "unit": {
+     "n": 2,
+     "values": {
+      "THS_PER": "Thousand persons",
+      "PC_POP": "Percentage of total population"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "2003",
+   "last_period_full": "2025",
+   "n_periods": 23,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "ludnosc": {
+   "dataset": "demo_pjan",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "NR": "Number"
+     }
+    },
+    "age": {
+     "n": 103,
+     "values": {
+      "TOTAL": "Total",
+      "Y_LT1": "Less than 1 year",
+      "Y1": "1 year",
+      "Y2": "2 years",
+      "Y3": "3 years",
+      "Y4": "4 years",
+      "Y5": "5 years",
+      "Y6": "6 years",
+      "Y7": "7 years",
+      "Y8": "8 years",
+      "Y9": "9 years",
+      "Y10": "10 years",
+      "Y11": "11 years",
+      "Y12": "12 years",
+      "Y13": "13 years",
+      "Y14": "14 years",
+      "Y15": "15 years",
+      "Y16": "16 years",
+      "Y17": "17 years",
+      "Y18": "18 years",
+      "Y19": "19 years",
+      "Y20": "20 years",
+      "Y21": "21 years",
+      "Y22": "22 years",
+      "Y23": "23 years"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1960",
+   "last_period_full": "2025",
+   "n_periods": 66,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "dzietnosc": {
+   "dataset": "demo_find",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "indic_de": {
+     "n": 12,
+     "values": {
+      "AGEMOTH": "Mean age of women at childbirth",
+      "AGEMOTH1": "Mean age of women at birth of first child",
+      "AGEMOTH2": "Mean age of women at birth of second child",
+      "AGEMOTH3": "Mean age of women at birth of third child",
+      "AGEMOTH4_MAX": "Mean age of women at birth of fourth and higher order child",
+      "LBIRTHR1PC": "Percentage first order live births",
+      "LBIRTHR2PC": "Percentage second order live births",
+      "LBIRTHR3PC": "Percentage third order live births",
+      "LBIRTHR4_MAXPC": "Percentage fourth and higher order live births",
+      "MEDAGEMOTH": "Median age of women at childbirth",
+      "NMARPCT": "Proportion of live births outside marriage",
+      "TOTFERRT": "Total fertility rate"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2024": "2024"
+     }
+    }
+   },
+   "last_period": {
+    "2024": "2024"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1960",
+   "last_period_full": "2024",
+   "n_periods": 65,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "dlugosc_zycia": {
+   "dataset": "demo_mlexpec",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "YR": "Year"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 97,
+     "values": {
+      "Y_LT1": "Less than 1 year",
+      "Y1": "1 year",
+      "Y2": "2 years",
+      "Y3": "3 years",
+      "Y4": "4 years",
+      "Y5": "5 years",
+      "Y6": "6 years",
+      "Y7": "7 years",
+      "Y8": "8 years",
+      "Y9": "9 years",
+      "Y10": "10 years",
+      "Y11": "11 years",
+      "Y12": "12 years",
+      "Y13": "13 years",
+      "Y14": "14 years",
+      "Y15": "15 years",
+      "Y16": "16 years",
+      "Y17": "17 years",
+      "Y18": "18 years",
+      "Y19": "19 years",
+      "Y20": "20 years",
+      "Y21": "21 years",
+      "Y22": "22 years",
+      "Y23": "23 years",
+      "Y24": "24 years"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2024": "2024"
+     }
+    }
+   },
+   "last_period": {
+    "2024": "2024"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1960",
+   "last_period_full": "2024",
+   "n_periods": 65,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "migracja": {
+   "dataset": "demo_gind",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "indic_de": {
+     "n": 28,
+     "values": {
+      "AVG": "Average population - total",
+      "CNMIGRAT": "Net migration plus statistical adjustment",
+      "CNMIGRATRT": "Crude rate of net migration plus statistical adjustment",
+      "DEATH": "Deaths - total",
+      "FAVG": "Average population - females",
+      "FDEATH": "Deaths - females",
+      "FJAN": "Population on 1 January - females",
+      "FLBIRTH": "Live births - females",
+      "GBIRTHRT": "Crude birth rate",
+      "GDEATHRT": "Crude death rate",
+      "GROW": "Total population change",
+      "GROWRT": "Crude rate of total population change",
+      "JAN": "Population on 1 January - total",
+      "LBIRTH": "Live births - total",
+      "MAVG": "Average population - males",
+      "MDEATH": "Deaths - males",
+      "MIGT": "Sum of immigration and emigration plus statistical adjustment (migration turnover plus statistical adjustment)",
+      "MIGTRT": "Crude rate of the sum of immigration and emigration plus statistical adjustment (crude rate of migration turnover plus statistical adjustment)",
+      "MJAN": "Population on 1 January - males",
+      "MLBIRTH": "Live births - males",
+      "NATGROW": "Natural change of population",
+      "NATGROWRT": "Crude rate of natural change of population",
+      "NATT": "Sum of births and deaths (natural turnover)",
+      "NATTRT": "Crude rate of sum of births and deaths (crude rate of natural turnover)",
+      "POPSHARE": "Population as a percentage of EU28 (2013-2020) population"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2026": "2026"
+     }
+    }
+   },
+   "last_period": {
+    "2026": "2026"
+   },
+   "updated": "2026-11-26T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "1960",
+   "last_period_full": "2026",
+   "n_periods": 67,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "arope": {
+   "dataset": "ilc_peps01n",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 2,
+     "values": {
+      "THS_PER": "Thousand persons",
+      "PC": "Percentage"
+     }
+    },
+    "age": {
+     "n": 34,
+     "values": {
+      "TOTAL": "Total",
+      "Y_LT6": "Less than 6 years",
+      "Y6-10": "From 6 to 10 years",
+      "Y6-11": "From 6 to 11 years",
+      "Y11-15": "From 11 to 15 years",
+      "Y12-17": "From 12 to 17 years",
+      "Y15-19": "From 15 to 19 years",
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y_LT16": "Less than 16 years",
+      "Y16-19": "From 16 to 19 years",
+      "Y16-24": "From 16 to 24 years",
+      "Y16-29": "From 16 to 29 years",
+      "Y16-64": "From 16 to 64 years",
+      "Y_GE16": "16 years or over",
+      "Y_LT18": "Less than 18 years",
+      "Y18-24": "From 18 to 24 years",
+      "Y18-64": "From 18 to 64 years",
+      "Y_GE18": "18 years or over",
+      "Y20-24": "From 20 to 24 years",
+      "Y20-29": "From 20 to 29 years",
+      "Y25-29": "From 25 to 29 years",
+      "Y25-49": "From 25 to 49 years",
+      "Y25-54": "From 25 to 54 years",
+      "Y50-64": "From 50 to 64 years"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-08T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "2015",
+   "last_period_full": "2025",
+   "n_periods": 11,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "gini": {
+   "dataset": "ilc_di12",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "age": {
+     "n": 2,
+     "values": {
+      "TOTAL": "Total",
+      "Y_LT18": "Less than 18 years"
+     }
+    },
+    "statinfo": {
+     "n": 1,
+     "values": {
+      "GINI_HND": "Gini coefficient (scale from 0 to 100)"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-11-12T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "2003",
+   "last_period_full": "2025",
+   "n_periods": 23,
+   "eu27_http": 200,
+   "eu27_ok": true
+  },
+  "wyzsze_wyksztalcenie": {
+   "dataset": "edat_lfse_03",
+   "geo_test": "PL",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 30,
+     "values": {
+      "Y15-19": "From 15 to 19 years",
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y15-34": "From 15 to 34 years",
+      "Y15-64": "From 15 to 64 years",
+      "Y15-69": "From 15 to 69 years",
+      "Y15-74": "From 15 to 74 years",
+      "Y18-24": "From 18 to 24 years",
+      "Y18-64": "From 18 to 64 years",
+      "Y18-69": "From 18 to 69 years",
+      "Y18-74": "From 18 to 74 years",
+      "Y20-24": "From 20 to 24 years",
+      "Y20-29": "From 20 to 29 years",
+      "Y20-34": "From 20 to 34 years",
+      "Y25-29": "From 25 to 29 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y25-54": "From 25 to 54 years",
+      "Y25-64": "From 25 to 64 years",
+      "Y25-69": "From 25 to 69 years",
+      "Y25-74": "From 25 to 74 years",
+      "Y30-34": "From 30 to 34 years",
+      "Y30-54": "From 30 to 54 years",
+      "Y35-44": "From 35 to 44 years",
+      "Y35-54": "From 35 to 54 years",
+      "Y45-54": "From 45 to 54 years"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "PC": "Percentage"
+     }
+    },
+    "isced11": {
+     "n": 6,
+     "values": {
+      "ED0-2": "Less than primary, primary and lower secondary education (levels 0-2)",
+      "ED3-8": "Upper secondary, post-secondary non-tertiary and tertiary education (levels 3-8)",
+      "ED3_4": "Upper secondary and post-secondary non-tertiary education (levels 3 and 4)",
+      "ED34_44": "Upper secondary and post-secondary non-tertiary education - general (levels 34 and 44)",
+      "ED35_45": "Upper secondary and post-secondary non-tertiary education - vocational (levels 35 and 45)",
+      "ED5-8": "Tertiary education (levels 5-8)"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL": "Poland"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1992",
+   "last_period_full": "2025",
+   "n_periods": 34,
+   "eu27_http": 200,
+   "eu27_ok": true
+  }
+ },
+ "regional": {
+  "r_ludnosc": {
+   "dataset": "demo_r_d2jan",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "NR": "Number"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 103,
+     "values": {
+      "TOTAL": "Total",
+      "Y_LT1": "Less than 1 year",
+      "Y1": "1 year",
+      "Y2": "2 years",
+      "Y3": "3 years",
+      "Y4": "4 years",
+      "Y5": "5 years",
+      "Y6": "6 years",
+      "Y7": "7 years",
+      "Y8": "8 years",
+      "Y9": "9 years",
+      "Y10": "10 years",
+      "Y11": "11 years",
+      "Y12": "12 years",
+      "Y13": "13 years",
+      "Y14": "14 years",
+      "Y15": "15 years",
+      "Y16": "16 years",
+      "Y17": "17 years",
+      "Y18": "18 years",
+      "Y19": "19 years",
+      "Y20": "20 years",
+      "Y21": "21 years",
+      "Y22": "22 years",
+      "Y23": "23 years"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1990",
+   "last_period_full": "2025",
+   "n_periods": 36
+  },
+  "r_dzietnosc": {
+   "dataset": "demo_r_frate2",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "NR": "Number"
+     }
+    },
+    "age": {
+     "n": 38,
+     "values": {
+      "TOTAL": "Total",
+      "Y10-14": "From 10 to 14 years",
+      "Y15": "15 years",
+      "Y16": "16 years",
+      "Y17": "17 years",
+      "Y18": "18 years",
+      "Y19": "19 years",
+      "Y20": "20 years",
+      "Y21": "21 years",
+      "Y22": "22 years",
+      "Y23": "23 years",
+      "Y24": "24 years",
+      "Y25": "25 years",
+      "Y26": "26 years",
+      "Y27": "27 years",
+      "Y28": "28 years",
+      "Y29": "29 years",
+      "Y30": "30 years",
+      "Y31": "31 years",
+      "Y32": "32 years",
+      "Y33": "33 years",
+      "Y34": "34 years",
+      "Y35": "35 years",
+      "Y36": "36 years",
+      "Y37": "37 years"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2024": "2024"
+     }
+    }
+   },
+   "last_period": {
+    "2024": "2024"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1990",
+   "last_period_full": "2024",
+   "n_periods": 35
+  },
+  "r_dlugosc_zycia": {
+   "dataset": "demo_r_mlifexp",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "YR": "Year"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 97,
+     "values": {
+      "Y_LT1": "Less than 1 year",
+      "Y1": "1 year",
+      "Y2": "2 years",
+      "Y3": "3 years",
+      "Y4": "4 years",
+      "Y5": "5 years",
+      "Y6": "6 years",
+      "Y7": "7 years",
+      "Y8": "8 years",
+      "Y9": "9 years",
+      "Y10": "10 years",
+      "Y11": "11 years",
+      "Y12": "12 years",
+      "Y13": "13 years",
+      "Y14": "14 years",
+      "Y15": "15 years",
+      "Y16": "16 years",
+      "Y17": "17 years",
+      "Y18": "18 years",
+      "Y19": "19 years",
+      "Y20": "20 years",
+      "Y21": "21 years",
+      "Y22": "22 years",
+      "Y23": "23 years",
+      "Y24": "24 years"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2024": "2024"
+     }
+    }
+   },
+   "last_period": {
+    "2024": "2024"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1990",
+   "last_period_full": "2024",
+   "n_periods": 35
+  },
+  "r_bezrobocie": {
+   "dataset": "lfst_r_lfu3rt",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "isced11": {
+     "n": 6,
+     "values": {
+      "TOTAL": "All ISCED 2011 levels",
+      "ED0-2": "Less than primary, primary and lower secondary education (levels 0-2)",
+      "ED3_4": "Upper secondary and post-secondary non-tertiary education (levels 3 and 4)",
+      "ED5-8": "Tertiary education (levels 5-8)",
+      "NRP": "No response",
+      "UNK": "Unknown"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 10,
+     "values": {
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y15-74": "From 15 to 74 years",
+      "Y_GE15": "15 years or over",
+      "Y20-64": "From 20 to 64 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y_GE25": "25 years or over",
+      "Y35-44": "From 35 to 44 years",
+      "Y45-54": "From 45 to 54 years",
+      "Y55-64": "From 55 to 64 years"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "PC": "Percentage"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1999",
+   "last_period_full": "2025",
+   "n_periods": 27
+  },
+  "r_pkb": {
+   "dataset": "nama_10r_2gdp",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 7,
+     "values": {
+      "MIO_EUR": "Million euro",
+      "EUR_HAB": "Euro per inhabitant",
+      "EUR_HAB_EU27_2020": "Euro per inhabitant in percentage of the EU27 (from 2020) average",
+      "MIO_NAC": "Million units of national currency",
+      "MIO_PPS_EU27_2020": "Million purchasing power standards (PPS, EU27 from 2020)",
+      "PPS_EU27_2020_HAB": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant",
+      "PPS_HAB_EU27_2020": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2024": "2024"
+     }
+    }
+   },
+   "last_period": {
+    "2024": "2024"
+   },
+   "updated": "2026-02-10T11:00:00+0100",
+   "http_full": 200,
+   "first_period": "2000",
+   "last_period_full": "2024",
+   "n_periods": 25
+  },
+  "r_zatrudnienie": {
+   "dataset": "lfst_r_lfe2emprt",
+   "geo_test": "PL92",
+   "http_last": 200,
+   "dimensions": {
+    "freq": {
+     "n": 1,
+     "values": {
+      "A": "Annual"
+     }
+    },
+    "unit": {
+     "n": 1,
+     "values": {
+      "PC": "Percentage"
+     }
+    },
+    "sex": {
+     "n": 3,
+     "values": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+     }
+    },
+    "age": {
+     "n": 12,
+     "values": {
+      "Y15-24": "From 15 to 24 years",
+      "Y15-64": "From 15 to 64 years",
+      "Y15-74": "From 15 to 74 years",
+      "Y_GE15": "15 years or over",
+      "Y20-64": "From 20 to 64 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y25-64": "From 25 to 64 years",
+      "Y_GE25": "25 years or over",
+      "Y35-44": "From 35 to 44 years",
+      "Y45-54": "From 45 to 54 years",
+      "Y55-64": "From 55 to 64 years",
+      "Y_GE65": "65 years or over"
+     }
+    },
+    "geo": {
+     "n": 1,
+     "values": {
+      "PL92": "Mazowiecki regionalny"
+     }
+    },
+    "time": {
+     "n": 1,
+     "values": {
+      "2025": "2025"
+     }
+    }
+   },
+   "last_period": {
+    "2025": "2025"
+   },
+   "updated": "2026-12-10T23:00:00+0100",
+   "http_full": 200,
+   "first_period": "1999",
+   "last_period_full": "2025",
+   "n_periods": 27
+  }
+ }
+}
